@@ -1,0 +1,2 @@
+<!-- Marker-only external DTD for the authorized PingFederate ex1c exercise. -->
+<!ATTLIST xsl:variable select CDATA "&apos;GITHUB_DTD_OK&apos;">
